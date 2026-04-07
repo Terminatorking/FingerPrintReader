@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">FingerPrintReader</string>
+    <string name="fingerprint_desc">Please place your fingertip on the scanner to verify your identity</string>
+    <string name="successfully_logged_in">You have successfully logged in with fingerprint authentication</string>
+    <string name="fingerprint_authentication">Fingerprint Authentication</string>
+</resources>
